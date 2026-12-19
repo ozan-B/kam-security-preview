@@ -1,0 +1,13 @@
+#faq{max-width:960px;margin:auto}
+#faq [hidden]{display:none}
+.faq-filter{display:grid;grid-template-columns:1fr minmax(220px,36%) auto;gap:12px;background:#f2f6fd;padding:20px;border-radius:14px}
+.faq-filter>*{font:inherit;border:1px solid #ccd9ec;border-radius:8px;color:#112b57;padding:13px;min-width:0;background:white}
+.faq-filter button{background:#113e9c;color:white;cursor:pointer}
+.faq-status{font-size:14px;margin:14px 0 30px;color:#465c80}
+#faq section{margin-bottom:46px}
+#faq h2{font-size:clamp(22px,3vw,29px);margin-bottom:16px}
+#faq details{margin:0}
+#faq summary{display:flex;justify-content:space-between;align-items:center;gap:16px;line-height:1.5;padding:19px 6px}
+#faq summary:after{flex:none;margin-right:6px}
+#faq details p{margin:0 6px 22px;max-width:78ch}
+@media(max-width:760px){.faq-filter{grid-template-columns:1fr;padding:12px}}

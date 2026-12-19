@@ -1,0 +1,11 @@
+.method-layout{display:grid;grid-template-columns:29% minmax(0,1fr);gap:7%;align-items:start}
+.method-layout nav{display:block;position:static;width:100%;min-width:0;max-height:none;overflow:visible;box-sizing:border-box;box-shadow:none;background:#f4f7fd;border-radius:14px;padding:24px;scroll-margin-top:115px}
+.method-layout nav h2{font-size:20px;margin:0 0 12px}
+.method-layout nav a{display:grid;grid-template-columns:2ch minmax(0,1fr);text-transform:none;white-space:normal;overflow-wrap:anywhere;gap:12px;padding:11px 0;color:#243b60;font-size:14px;line-height:1.5;border-top:1px solid #dce5f5}
+.method-layout nav a:hover,.method-layout nav span,.method-layout section h2 span,.method-up{color:#1956dd}
+.method-layout section{scroll-margin-top:115px;margin-bottom:36px;padding-bottom:12px;border-bottom:1px solid #dce5f5}
+.method-layout section h2{font-size:clamp(24px,2vw,32px);line-height:1.25;margin:0 0 20px;display:flex;align-items:baseline;gap:15px}
+.method-layout section h2 span{font-size:16px;letter-spacing:1px}
+.method-layout section p{margin:0 0 20px}
+.method-up{display:inline-block;font-size:14px;margin-bottom:12px}
+@media(max-width:900px){.method-layout{display:block}.method-layout nav{margin-bottom:40px}}

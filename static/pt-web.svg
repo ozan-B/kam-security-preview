@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320">
+<title>Web uygulamasından API aracılığıyla veri erişimi</title>
+<defs><radialGradient id="bg" cx=".48" cy=".38" r=".7"><stop stop-color="#18448a"/><stop offset="1" stop-color="#071735"/></radialGradient><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#97beff" stroke-opacity=".11" fill="none"/></pattern></defs>
+<rect width="560" height="320" fill="url(#bg)"/><rect width="560" height="320" fill="url(#grid)"/>
+<path d="M100 139H460" fill="none" stroke="#5ce3fa" stroke-width="2"/>
+<g transform="translate(100 139)"><rect x="-46" y="-46" width="92" height="92" rx="21" fill="#0d2960" stroke="#659bff" stroke-width="2"/><path d="M-26 -19h52v38h-52ZM-26 -8h52M-20 -14h1m6 0h1M-8 -1l-7 6 7 6M8 -1l7 6 -7 6" fill="none" stroke="#87f5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text y="73" fill="white" font-family="Arial,sans-serif" font-size="20" text-anchor="middle">Web</text></g>
+<g transform="translate(280 139)"><rect x="-46" y="-46" width="92" height="92" rx="21" fill="#0d2960" stroke="#659bff" stroke-width="2"/><path d="M-17 -4h34v24h-34ZM-11 -4v-7a11 11 0 0 1 22 0v7M0 6v5" fill="none" stroke="#87f5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text y="73" fill="white" font-family="Arial,sans-serif" font-size="20" text-anchor="middle">API yetkisi</text></g>
+<g transform="translate(460 139)"><rect x="-46" y="-46" width="92" height="92" rx="21" fill="#0d2960" stroke="#659bff" stroke-width="2"/><path d="M-20 -14a20 7 0 1 0 40 0a20 7 0 1 0 -40 0M-20 -14v28a20 7 0 0 0 40 0v-28M-20 0a20 7 0 0 0 40 0" fill="none" stroke="#87f5ff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><text y="73" fill="white" font-family="Arial,sans-serif" font-size="20" text-anchor="middle">Veri tabanı</text></g>
+</svg>

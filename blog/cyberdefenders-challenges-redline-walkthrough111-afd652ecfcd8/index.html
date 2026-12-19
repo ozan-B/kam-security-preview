@@ -1,0 +1,127 @@
+
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CyberDefenders Challenges: RedLine Walkthrough111 | KamCyber</title>
+<meta name="description" content="https://cyberdefenders.org/blueteam-ctf-challenges/106">
+<link rel="stylesheet" href="/kam-security-preview/static/swiper.css">
+<link rel="stylesheet" href="/kam-security-preview/static/corporate.css?v=17">
+
+<script defer src="/kam-security-preview/static/site.js?v=11"></script>
+<link rel="stylesheet" href="/kam-security-preview/static/medium.css?v=2"><script defer src="/kam-security-preview/static/medium.js"></script>
+<link rel="stylesheet" href="/kam-security-preview/static/responsive.css?v=3">
+<meta name="robots" content="noindex,nofollow"></head><body>
+
+<header><div class="wrap bar">
+<a href="/kam-security-preview/"><img src="/kam-security-preview/static/kam-header.svg" width="116" height="46" alt="KAM Security ana sayfa"></a>
+<button id="menu" aria-controls="nav" aria-expanded="false">Menü ☰</button>
+<nav id="nav" aria-label="Ana menü">
+
+<details><summary >Hizmetler</summary>
+<div class="mega"><div class="wrap"><div class="megagrid">
+<div><strong>Güvenlik testleri ve adli bilişim</strong><a href="/kam-security-preview/hizmetler/sizma-testi/">Sızma Testi</a><a href="/kam-security-preview/hizmetler/red-team/">Red Team</a><a href="/kam-security-preview/hizmetler/zafiyet-yonetimi/">Zafiyet Yönetimi</a><a href="/kam-security-preview/hizmetler/guvenli-yazilim/">Güvenli Yazılım</a><a href="/kam-security-preview/hizmetler/adli-bilisim/">Adli Bilişim</a>
+</div><div><strong>Güvenlik operasyonları</strong><a href="/kam-security-preview/hizmetler/guvenlik-izleme/">Güvenlik İzleme ve Log Analizi</a><a href="/kam-security-preview/hizmetler/olay-mudahalesi/">Olay Müdahalesi</a><a href="/kam-security-preview/hizmetler/uc-nokta-guvenligi/">Uç Nokta Güvenliği</a><a href="/kam-security-preview/hizmetler/tehdit-istihbarati/">Tehdit İstihbaratı</a>
+</div><div><strong>Altyapı ve danışmanlık</strong><a href="/kam-security-preview/hizmetler/kimlik-ve-erisim/">Kimlik ve Erişim Yönetimi</a><a href="/kam-security-preview/hizmetler/altyapi-guvenligi/">Sunucu ve Ağ Güvenliği</a><a href="/kam-security-preview/hizmetler/iso-27001-danismanligi/">ISO 27001 Danışmanlığı</a><a href="/kam-security-preview/hizmetler/kvkk-ve-uyum/">KVKK ve Uyum</a><a href="/kam-security-preview/hizmetler/farkindalik-egitimleri/">Siber Güvenlik ve BT Eğitimleri</a>
+</div>
+<div class="discover"><a href="/kam-security-preview/hizmetler/">Hizmetler <span>→</span></a>
+Güvenlik testlerini, izleme ve danışmanlık hizmetlerini inceleyin.</div>
+</div></div></div></details>
+
+<details><summary >Çözümler</summary>
+<div class="mega"><div class="wrap"><div class="megagrid">
+<div><strong>Teknolojiler</strong><a href="/kam-security-preview/cozumler/siem/">SIEM</a><a href="/kam-security-preview/cozumler/opencti/">Tehdit İstihbaratı (CTI)</a><a href="/kam-security-preview/cozumler/gravityzone/">Antivirüs Çözümleri</a>
+</div><div><strong>Altyapı</strong><a href="/kam-security-preview/cozumler/sophos/">Firewall Kurulum, Yönetim ve Danışmanlığı</a><a href="/kam-security-preview/cozumler/active-directory/">Active Directory</a>
+</div><div><strong>Sektörler</strong><a href="/kam-security-preview/cozumler/belediyeler/">Belediyeler ve yerel yönetimler</a><a href="/kam-security-preview/cozumler/kamu/">Kamu kurumları</a><a href="/kam-security-preview/cozumler/ozel-sektor/">Özel sektör</a><a href="/kam-security-preview/cozumler/kobi/">KOBİ’ler</a><a href="/kam-security-preview/cozumler/uretim-tesisleri/">Üretim Tesisleri ve Fabrikalar</a>
+</div>
+<div class="discover"><a href="/kam-security-preview/cozumler/">Çözümler <span>→</span></a>
+Kurumunuza uygun teknolojileri ve kullanım alanlarını keşfedin.</div>
+</div></div></div></details>
+
+<details><summary >Kaynaklar</summary>
+<div class="mega"><div class="wrap"><div class="megagrid">
+<div><strong>Rehberler</strong><a href="/kam-security-preview/bilgi-merkezi/proje-hazirligi/">Sızma testi teklifi için hangi bilgiler gerekir?</a><a href="/kam-security-preview/bilgi-merkezi/inceleme-talebi/">Dijital inceleme ve veri kurtarma talebi</a><a href="/kam-security-preview/bilgi-merkezi/sik-sorulan-sorular/">Sık sorulan sorular</a>
+</div>
+<div class="discover"><a href="/kam-security-preview/bilgi-merkezi/">Kaynaklar <span>→</span></a>
+Proje hazırlığından sonuçların takibine kadar rehberlerimizi okuyun.</div>
+</div></div></div></details>
+
+<details><summary >Kurumsal</summary>
+<div class="mega"><div class="wrap"><div class="megagrid">
+<div><strong>KamCyber</strong><a href="/kam-security-preview/kurumsal/hakkimizda/">Hakkımızda</a><a href="/kam-security-preview/kurumsal/calisma-yontemimiz/">Çalışma yöntemimiz</a><a href="/kam-security-preview/kurumsal/sertifikalarimiz/">Sertifikalarımız</a><a href="/kam-security-preview/kurumsal/aydinlatma-metni/">Aydınlatma Metni</a>
+</div>
+<div class="discover"><a href="/kam-security-preview/kurumsal/">Kurumsal <span>→</span></a>
+Ekibimizi ve çalışma yöntemimizi tanıyın.</div>
+</div></div></div></details>
+
+<a href="/kam-security-preview/hizmetler/farkindalik-egitimleri/">Eğitimler</a>
+<a href="/kam-security-preview/blog/">Blog</a><a href="/kam-security-preview/iletisim/">İletişim</a></nav>
+
+<a class="action" href="/kam-security-preview/iletisim/?konu=Teklif%20talebi">Teklif Al <span>↗</span></a>
+
+</div></header>
+
+
+
+<main>
+
+<section class="hero inner"><div class="wrap"><div class="crumb"><a href="/kam-security-preview/">Ana Sayfa</a> / <a href="/kam-security-preview/blog/">Blog</a> / CyberDefenders Challenges: RedLine Walkthrough111</div>
+<h1>CyberDefenders Challenges: RedLine Walkthrough111</h1><p>https://cyberdefenders.org/blueteam-ctf-challenges/106</p></div></section>
+<div class="wrap block">
+
+
+<div class="columns"><article class="story">
+<p class="byline">Yazar: <strong>Ozan Bozkurt</strong></p>
+
+<img class="cover"  alt="" src="/kam-security-preview/media/blog/kam-covers/kam-27.jpg">
+
+<div class="medium-body">
+<hr><figure><a href="https://cdn-images-1.medium.com/max/800/0*CH4jjwb2ORG03OGO.jpg" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/0*CH4jjwb2ORG03OGO.jpg" width="700" height="416" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><p><a href="https://cyberdefenders.org/blueteam-ctf-challenges/106#nav-questions" rel="noopener noreferrer">https://cyberdefenders.org/blueteam-ctf-challenges/106</a></p><p><strong>Kategori:</strong> <em>Dijital Adli Tıp</em></p><p><strong>Zorluk Seviyesi: </strong><em>Kolay</em></p><h4><strong>Senaryo:</strong></h4><p><em>Security Blue ekibinin bir üyesi olarak, göreviniz ele geçirilen bir bellek dökümünü incelemektir. Volatility gibi araçlar kullanılarak, saldırganın hareketlerini analiz etmek ve Ağ Saldırı Tespit Sistemi “NIDS”yi atlatma yöntemlerini anlamak amaçlanmaktadır. Bu inceleme, saldırıda kullanılan belirli kötü amaçlı yazılım ailesinin ve özelliklerinin tanımlanmasını içerecek. Aynı zamanda, saldırganın bıraktığı izleri tespit etme ve azaltma göreviniz de bulunmaktadır.</em></p><h4><strong>Araçlar:</strong></h4><p>Volatility</p><h4><strong>Analiz Açıklaması:</strong></h4><p><em>Bu mücadelede, indirilen bellek dökümünü Volatility aracı kullanarak analiz edeceğim. Amacımız, saldırganın ele geçirilen makinede gerçekleştirdiği adımları belirlemek ve Ağ Saldırı Tespit Sistemi “NIDS”yi nasıl atlatmayı başardığını ortaya çıkarmak.</em></p><p><em>Analiz sürecinde, Volatility ile bellek dökümü üzerinde derinlemesine bir inceleme yapacağız. Bu inceleme, saldırıda kullanılan kötü amaçlı yazılım ailesini tespit etmeyi ve saldırganın izlerini ortaya çıkarmayı hedefler. Ayrıca, NIDS’yi atlatma teknikleri ve sisteme bırakılan izlerin temizlenmesi üzerine odaklanacağız.</em></p><p><em>Bu analizde elde edilecek bulgular, saldırı yöntemlerini anlamamıza ve savunma mekanizmalarını güçlendirmemize yardımcı olacaktır. Bu sayede, benzer saldırıları engellemek veya daha hızlı tespit etmek için alınacak önlemler konusunda değerli bilgi elde edilecektir.</em></p><p><em>Analiz sırasında elde edilen bulgular, hem saldırının detaylarını anlamak hem de gelecekte benzer saldırıları engellemek için savunma stratejilerini geliştirmek adına büyük önem taşımaktadır.</em></p><h3><strong>Sorular:</strong></h3><h3>S1) Şüpheli sürecin adı nedir?</h3><blockquote>İndirdiğiniz zip dosyasını unzip aracı ile çıkartın .</blockquote><blockquote>şifre = cyberdefenders.org</blockquote><figure><a href="https://cdn-images-1.medium.com/max/800/1*nyzoMErBjlZ2m9PuVcAw5w.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*nyzoMErBjlZ2m9PuVcAw5w.png" width="929" height="139" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><p>Dosyanın analizi için Volatility aracını kullanarak MemoryDump.mem dosyasını inceleyeceğim. İlk olarak, “malfind” eklentisini kullanarak kullanıcı modu belleğinde gizli veya enjekte edilmiş kodları/DLL’leri tespit etmeye odaklanacağım. Bu eklenti, şüpheli süreçleri hızlı bir şekilde bulmama yardımcı olabilir. Bu süreç, olası gizli süreçleri veya kötü niyetli yazılım bileşenlerini bulmak için bellek bölgesini tarayacak ve şüpheli veya enfekte edilmiş alanları belirlemeye odaklanacak.</p><figure><a href="https://cdn-images-1.medium.com/max/800/1*cmyRyJu-0NaEw7nvM4w56g.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*cmyRyJu-0NaEw7nvM4w56g.png" width="1419" height="977" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><p>Ardından, şüpheli işlem kimliğiyle “pslist” eklentisini kullanarak ilişkili üst düzey işlemleri inceleyeceğim. Bu adım, şüpheli işlemin bağlantılı olduğu diğer işlemleri tespit etmeme yardımcı olacak. Bu sayede, saldırganın sisteme etkisi ve olası tehditler daha detaylı bir şekilde analiz edilebilir.</p><figure><a href="https://cdn-images-1.medium.com/max/800/1*-hs0bWS4AsjcncpvhfdxCQ.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*-hs0bWS4AsjcncpvhfdxCQ.png" width="1451" height="160" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><p>Süpheli süreçlerin süreç kimliği 5896 olabilir” düşüncesiyle, VirusTotal’de bu süreci yeniden kontrol etmek istedim. Bunun için aşağıdaki komutu kullandım.</p><figure><a href="https://cdn-images-1.medium.com/max/800/1*vMVCOw9CI2cWSKp5rXEhig.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*vMVCOw9CI2cWSKp5rXEhig.png" width="1407" height="1152" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><p>Ardından yürütülebilir dosyanın hashini kontrol edin. Aşağıdaki komutu kullanın:</p><figure><a href="https://cdn-images-1.medium.com/max/800/1*bVLTapLFQMIJquqj82EmXA.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*bVLTapLFQMIJquqj82EmXA.png" width="1165" height="157" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><p>Ardından VirusTotal’daki karma değerini kontrol edin.</p><figure><a href="https://cdn-images-1.medium.com/max/800/1*-wlHQ1VELhYMIiH_vuIdCw.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*-wlHQ1VELhYMIiH_vuIdCw.png" width="1365" height="953" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><p>Dosya truva atı olarak tanımlandı.</p><blockquote><strong><em>Cevap</em></strong><em> : ﹡﹡﹡﹡t﹡.exe</em></blockquote><h3>S2) Şüpheli sürecin alt süreç adı nedir?</h3><p>Şüpheli işlemler tespit edildikten sonra, “pslist” eklentisi kullanılarak S1'deki görselde gösterildiği gibi alt süreçleri bulabiliriz. Bu süreç, şüpheli ana işlemle ilişkili alt düzeydeki işlemleri gösterir, böylece saldırganın sisteme etkisini ve işletim sistemi seviyesindeki etkileşimlerini daha detaylı bir şekilde anlamamıza yardımcı olur. Bu alt süreçler, saldırganın izlediği yol hakkında daha derin bir içgörü sunabilir.</p><figure><a href="https://cdn-images-1.medium.com/max/800/1*-hs0bWS4AsjcncpvhfdxCQ.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*-hs0bWS4AsjcncpvhfdxCQ.png" width="1451" height="160" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><p>Alt süreç, süreç kimliği 7732'dir.</p><blockquote><strong><em>Cevap</em></strong><em>: ﹡﹡n﹡﹡﹡﹡﹡.exe</em></blockquote><h3>S3) Şüpheli işlem bellek bölgesine uygulanan bellek koruması nedir?</h3><p>“Malfind” eklentisini kullanarak 1. Çeyrekte yapılan analizde, Vads Protection bölümünde bellek koruma yöntemini belirleyebileceksiniz. Bu koruma yöntemleri, saldırı tespitinde ve savunmada kritik öneme sahiptir, çünkü sistemi korumak adına hangi önlemlerin alınması gerektiği konusunda önemli bir gösterge olabilir.</p><figure><a href="https://cdn-images-1.medium.com/max/800/1*_pDQOJLF4HDSGNbIsaJfYg.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*_pDQOJLF4HDSGNbIsaJfYg.png" width="1419" height="977" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><blockquote><strong><em>Cevap</em></strong><em>: P﹡﹡﹡_E﹡﹡﹡﹡﹡﹡_R﹡﹡﹡﹡﹡﹡﹡﹡</em></blockquote><h3>S4) VPN bağlantısından sorumlu sürecin adı nedir?</h3><p>VPN işlemleri olabilecek işlemler için analiz edelim.Bunun için aşağıdaki komutu yazın.</p><figure><a href="https://cdn-images-1.medium.com/max/800/1*fg-Fe39v1pC2PHt8KJYp-A.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*fg-Fe39v1pC2PHt8KJYp-A.png" width="1333" height="59" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><figure><a href="https://cdn-images-1.medium.com/max/800/1*nUdVyb9WbbmZ0_uQlRh79Q.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*nUdVyb9WbbmZ0_uQlRh79Q.png" width="1880" height="327" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><p>Tun2socks.exe, büyük olasılıkla VPN ile ilişkili bir süreçtir ve VPN bağlantısından sorumlu olan ana işlem kimliği 6724'tür.</p><blockquote><strong><em>Cevap</em></strong><em> : ﹡u﹡﹡﹡﹡﹡.exe</em></blockquote><h3>S5) Saldırganın IP adresi nedir?</h3><p>Ağ bağlantılarınıza bir göz atın ve herhangi bir ağ bağlantısının başka hedeflere gidip gitmediğini görmek için S1'de bulunan bulunan şüpheli işlemleri arayın.</p><figure><a href="https://cdn-images-1.medium.com/max/800/1*K-LMfa1RJU5ybIjoWaSvlA.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*K-LMfa1RJU5ybIjoWaSvlA.png" width="1464" height="166" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><p>Sonrasında şüpheli işlemler, 80 numaralı bağlantı noktasında belirli bir şüpheli IP adresi ile bağlantı kurdu. Daha sonra bu şüpheli IP adresini VirusTotal ile kontrol edeceksiniz.</p><figure><a href="https://cdn-images-1.medium.com/max/800/1*ng6CPD5P2p4DseKTkXoMnQ.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*ng6CPD5P2p4DseKTkXoMnQ.png" width="1103" height="917" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><p>Daha sonra <a href="https://tracker.viriback.com/" rel="noopener noreferrer">https://tracker.viriback.com/</a> sitesine gidip bulmuş olduğumuz şüpheli ip’yi bu sitede taratıyoruz.</p><figure><a href="https://cdn-images-1.medium.com/max/800/1*2Bxru4G0PbxVwsoHeWcnRg.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*2Bxru4G0PbxVwsoHeWcnRg.png" width="1023" height="531" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><p>Şüpheli bir IP adresi, ViriBlack tarafından kötü amaçlı yazılım olarak bildirildi .</p><blockquote><strong><em>Cevap</em></strong><em> : 7*.﹡1.﹡﹡﹡.2﹡</em></blockquote><h3>S6) Önceki eserlere dayanarak. Kötü amaçlı yazılım ailesinin adı nedir?</h3><p>Elimizdeki bilgilere göre, kötü amaçlı yazılım ailesinin ne olduğunu henüz belirleyemedik ancak sorunun adının, “RedLine Stealer” adlı kötü amaçlı yazılım ailesine bir gönderme olabileceği görülüyor. Bellekteki stringleri kontrol etmek için “RedLine Stealer” anahtar kelimesini kullanıyoruz.</p><figure><a href="https://cdn-images-1.medium.com/max/800/1*qGkr-exRr8hgyRvNX4BXeQ.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*qGkr-exRr8hgyRvNX4BXeQ.png" width="839" height="1103" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><p>“Redlinestealer!mclgUS$PDF/Phish.” Bu bir Tehdit adına benziyor, bu yüzden onu aradık ve Windows Defenders Tehdit adı olduğunu bulduk ve sonunda “RedLine Stealer” kötü amaçlı yazılım ailesini bulduk.</p><figure><a href="https://cdn-images-1.medium.com/max/800/1*qdD46Jg4XWBfAeWmPtJuEA.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*qdD46Jg4XWBfAeWmPtJuEA.png" width="1223" height="919" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><blockquote><strong><em>Cevap</em></strong><em>: RedLine Stealer</em></blockquote><h3>S7) Saldırganın ziyaret ettiği PHP dosyasının tam URL’si nedir?</h3><p>ViriBlack C2 Tacker’da bulunan bilgilere dayanarak, MemoryDump.mem dosyasındaki dizeleri aramak için anahtar kelime olarak kullanılabilir. aşağıdaki komutu kullanın:</p><p>İP kısmına ViriBlack ‘te zararlı olduğunu kesinleştirdiğimiz ip bilgisini girin.</p><figure><a href="https://cdn-images-1.medium.com/max/800/1*x7OwbvYnI5GDb2tIQ3MJdA.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*x7OwbvYnI5GDb2tIQ3MJdA.png" width="803" height="267" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><blockquote><strong><em>Cevap</em></strong><em>: </em><a href="http://﹡﹡.﹡﹡.﹡﹡﹡.﹡﹡/store/games/﹡﹡﹡﹡x.php" rel="noopener noreferrer"><em>http://﹡﹡.﹡﹡.﹡﹡﹡.﹡﹡/store/games/﹡﹡﹡﹡x.php</em></a></blockquote><h3>S8) Kötü amaçlı yürütülebilir dosyanın tam yolu nedir?</h3><p>Tam yolu elde etmek için, aramada kötü amaçlı işlemlerin adlarını kullanarak bellekteki dosyaları taramak için “filescan” eklentisi kullanılabilir</p><figure><a href="https://cdn-images-1.medium.com/max/800/1*kL4g25sbnuxlMLgLSE4MjQ.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*kL4g25sbnuxlMLgLSE4MjQ.png" width="864" height="148" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><blockquote><strong><em>Cevap</em></strong><em>: C:\Users\Tammam\﹡﹡﹡﹡﹡﹡﹡\﹡﹡﹡﹡﹡\﹡﹡﹡﹡\﹡﹡﹡﹡﹡﹡﹡﹡﹡﹡\﹡﹡﹡﹡﹡﹡.exe</em></blockquote>
+</div>
+
+<a class="privacy" href="/kam-security-preview/blog/">← Tüm yazılar</a></article>
+<aside><h3>Redline</h3><a href="/kam-security-preview/blog/?category=Redline">Bu kategorideki yazılar →</a>
+<h3>Diğer yazılar</h3><a href="/kam-security-preview/blog/mimikatz-ile-dcsync-attack-ve-splunk-ile-detection-d7a9169ec917/">Mimikatz ile DCSync Attack ve Splunk ile Detection</a><a href="/kam-security-preview/blog/sharphound-kullanilarak-active-directory-kesif-faaliyetlerinin-splunk-ile-tespit-edilmesi-b073a383b077/">SharpHound Kullanılarak Active Directory Keşif Faaliyetlerinin Splunk ile Tespit Edilmesi</a><a href="/kam-security-preview/blog/password-spraying-attack-ve-splunk-ile-detection-8a00c209562f/">Password Spraying Attack ve Splunk ile Detection</a><a href="/kam-security-preview/blog/mythic-c2-server-ile-as-rep-roasting-attack-ve-splunk-ile-detection-5c46bccf3e3f/">Mythic C2 Server ile AS-REP Roasting Attack ve Splunk ile Detection</a>
+</aside></div>
+
+
+
+</div>
+</main>
+<footer id="alt-menu">
+<div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand"><a href="/kam-security-preview/"><img src="/kam-security-preview/static/kam.svg" alt="KAM Security" width="126" height="50"></a>
+<p>Kamu kurumları ve özel sektör için sızma testi, güvenlik izleme ve adli bilişim hizmetleri sunuyoruz.</p></div>
+<div><h3><a href="/kam-security-preview/hizmetler/">Hizmetler</a></h3>
+<a href="/kam-security-preview/hizmetler/sizma-testi/">Sızma Testi</a>
+<a href="/kam-security-preview/hizmetler/red-team/">Red Team</a>
+<a href="/kam-security-preview/hizmetler/guvenlik-izleme/">SOC Hizmeti</a>
+<a href="/kam-security-preview/hizmetler/adli-bilisim/">Adli Bilişim</a>
+<a href="/kam-security-preview/hizmetler/olay-mudahalesi/">Olay Müdahalesi</a></div>
+<div><h3><a href="/kam-security-preview/cozumler/">Çözümler</a></h3>
+<a href="/kam-security-preview/cozumler/siem/">SIEM</a>
+<a href="/kam-security-preview/cozumler/uretim-tesisleri/">Üretim ve Fabrikalar</a><a href="/kam-security-preview/cozumler/opencti/">Tehdit İstihbaratı (CTI)</a>
+<a href="/kam-security-preview/cozumler/sophos/">Firewall Kurulum, Yönetim ve Danışmanlığı</a>
+<a href="/kam-security-preview/cozumler/active-directory/">Active Directory</a></div>
+<div><h3>Eğitim ve Danışmanlık</h3>
+<a href="/kam-security-preview/hizmetler/farkindalik-egitimleri/">Farkındalık Eğitimleri</a>
+<a href="/kam-security-preview/hizmetler/iso-27001-danismanligi/">ISO 27001 Danışmanlığı</a>
+<a href="/kam-security-preview/hizmetler/kvkk-ve-uyum/">KVKK ve Uyum</a></div>
+<div><h3><a href="/kam-security-preview/bilgi-merkezi/">Kaynaklar</a></h3>
+<a href="/kam-security-preview/blog/">Blog</a><a href="/kam-security-preview/bilgi-merkezi/proje-hazirligi/">Sızma Testi Teklifi</a>
+<a href="/kam-security-preview/bilgi-merkezi/sik-sorulan-sorular/">Sık Sorulan Sorular</a></div>
+<div><h3><a href="/kam-security-preview/kurumsal/">Kurumsal</a></h3>
+<a href="/kam-security-preview/kurumsal/hakkimizda/">Hakkımızda</a>
+<a href="/kam-security-preview/kurumsal/calisma-yontemimiz/">Nasıl Çalışıyoruz?</a>
+<a href="/kam-security-preview/kurumsal/sertifikalarimiz/">Sertifikalarımız</a>
+<a href="/kam-security-preview/iletisim/">İletişim</a></div>
+</div>
+<div class="foot-base"><span>© 2026 KamCyber</span><a href="/kam-security-preview/kurumsal/aydinlatma-metni/">Aydınlatma Metni</a><span>Gaziantep, Türkiye</span><a href="mailto:info@kamcyber.com">info@kamcyber.com</a></div>
+</div>
+</footer>
+</body></html>
+
+
+
+

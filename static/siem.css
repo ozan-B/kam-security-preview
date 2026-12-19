@@ -1,0 +1,41 @@
+.siem p{line-height:1.8;font-size:16px;color:#415474;margin:14px 0 0}
+.siem h2{font-size:clamp(25px,2.2vw,34px);line-height:1.24}
+.siem p+h2{margin-top:32px}
+.siem-hero{background:linear-gradient(90deg,#04112a 5%,#04112afa 34%,#04112ac9 48%,transparent 80%),url('soc-analysts.png') right 55%/56% auto no-repeat,#04112a;color:white;padding:clamp(54px,5vw,86px) 0}
+.siem-hero .wrap>div{color:#c4d3ee;font-size:14px}
+.siem-hero h1{margin:30px 0 6px}
+.siem-hero h2{font-size:clamp(21px,2vw,30px)}
+.siem-hero p{max-width:min(49%,590px);color:#e3edff;font-size:18px;margin:20px 0 30px}
+.siem-row,.siem-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7%;align-items:center}
+.siem-row,.siem-cases,.siem-contact{padding:clamp(44px,5vw,80px) 0}
+.siem-board{background:linear-gradient(140deg,#091733,#102f56);color:white;margin:0;border-radius:18px;padding:clamp(20px,3vw,38px);box-shadow:0 18px 45px #0a245323}
+.siem-board figcaption,.siem-source{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.siem-board figcaption{font-size:21px;font-weight:700}
+.siem-board small{color:#bfdaff;font-size:13px;font-weight:500}
+.siem-metric{margin:22px 0 12px;color:#c7dcf9}
+.siem-metric b{font-size:26px;color:white;margin-right:6px}
+.siem-board svg{display:block;width:100%;margin-bottom:22px}
+.siem-source{border-top:1px solid #365073;padding:12px 0;font-size:15px}
+.siem-source b{color:#70edda;white-space:nowrap}
+.siem-source:last-of-type b{color:#ffc470}
+.siem-board>small{display:block;margin-top:10px}
+.siem-cases{background:#eef4ff}
+.siem-cases small{color:#1855d3;font-weight:750;letter-spacing:.12em}
+.siem-cases h2{margin:10px 0 34px}
+.siem-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:4%;align-items:start}
+.siem-grid>div{border-top:2px solid #3971ed;padding-top:20px}
+.siem-grid h3{font-size:21px}
+.siem-row img{width:100%;height:100%;max-height:510px;object-fit:cover;border-radius:18px}
+.siem-follow{background:#081a3b;color:white}
+.siem-follow .siem-row{align-items:start}
+.siem-follow p{color:#dbe7ff}
+.siem-contact{text-align:center}
+.siem-contact a{display:inline-flex;margin:24px 14px 0;font-weight:700}
+@media(max-width:900px){
+.siem-hero{background-size:cover,cover;background-position:center;background-image:linear-gradient(90deg,#04112af5,#04112abf),url('soc-analysts.png')}
+.siem-hero p{max-width:590px;font-size:16px}
+.siem-row,.siem-grid{grid-template-columns:minmax(0,1fr);gap:32px}
+.siem-row img{height:clamp(210px,45vw,360px)}
+.siem-source{font-size:14px}
+.siem-board figcaption{font-size:18px}
+}

@@ -1,0 +1,83 @@
+/* Shared layout rules loaded after the page-specific stylesheets. */
+html{scroll-padding-top:96px}
+main :is(h1,h2,h3,h4,summary,p,li,td,th,address),footer a{overflow-wrap:anywhere}
+main :is(.wrap,.columns,.ex-grid,.pt-row,.grid,.pillars,.posts)>*{min-width:0}
+main img:not(.photo-strip img){max-width:100%}
+.earth{aspect-ratio:1}
+.earth img{display:block}
+.story .medium-body pre{max-width:100%;overflow-x:auto;overscroll-behavior-inline:contain}
+.story .medium-picture img{height:auto;max-width:100%}
+.story .medium-body code{overflow-wrap:anywhere}
+.story .medium-body pre code{overflow-wrap:normal}
+.story .medium-body figure{max-width:100%}
+.sectors:not(.swiper-initialized) .swiper-wrapper{gap:24px}
+.sectors:not(.swiper-initialized) .swiper-slide{width:100%;flex-shrink:0}
+@media(min-width:700px){
+ .sectors:not(.swiper-initialized) .swiper-slide{width:calc((100% - 24px)/2)}
+}
+@media(min-width:1080px){
+ .sectors:not(.swiper-initialized) .swiper-slide{width:calc((100% - 48px)/3)}
+}
+@media(max-width:1100px){
+ #menu,.bar .action,.bar .brochure{min-height:44px}
+ #menu{white-space:nowrap}
+ #nav.open{max-height:calc(100dvh - 88px);overscroll-behavior:contain;grid-template-columns:minmax(0,1fr);gap:2px;padding-block:10px 24px}
+ #nav.open :is(summary,a){display:flex;align-items:center;min-height:44px;overflow-wrap:anywhere}
+ #nav.open summary{justify-content:space-between}
+ #nav.open .mega .wrap{width:100%}
+ #nav.open .megagrid{padding:0 0 12px 12px}
+ #nav.open .megagrid a{padding:8px 0}
+ .columns{grid-template-columns:minmax(0,1fr)}
+ .columns aside{position:static;max-height:none}
+ input,select,textarea{font-size:16px}
+ .foot-grid a{padding-block:5px}
+}
+@media(min-width:700px) and (max-width:1050px){
+ .stage .stagebody{display:grid;grid-template-columns:52% 48%;gap:0;min-height:0;width:92%}
+ .stage .intro{padding:clamp(36px,5vw,56px) 0}
+ .stage .intro h1{font-size:5.7vw;margin:20px 0}
+ .stage .intro p{font-size:clamp(16px,1.8vw,18px);line-height:1.6;margin-bottom:22px}
+ .stage .earth{position:absolute;right:-4%;width:53%;margin:0}
+ .stage .notice{font-size:13px}
+ .hero-services{column-gap:12px}
+}
+@media(max-width:800px){
+ html{scroll-padding-top:78px}
+ #nav.open{max-height:calc(100dvh - 70px)}
+ .line{row-gap:14px}
+ .inner h1,.ex-hero h1,.who h1{font-size:clamp(29px,7vw,44px);line-height:1.14}
+ .ex-grid img,.pt-row img,.sector-case img,.visual img,.siem-row img,.av img{display:block}
+ .blogsearch :is(select,input,button),#compose :is(input,textarea,select){font-size:16px;min-width:0;max-width:100%}
+ .ex-grid details summary,.ex-related a{min-height:44px}
+ .foot-grid>*{min-width:0}
+}
+@media(max-width:699px){
+ .stage .intro{padding-top:clamp(30px,8vw,46px)}
+ .stage .intro h1{margin:18px 0}
+ .stage .intro p{font-size:16px;line-height:1.6;margin-bottom:20px}
+ .stage .earth{width:min(90%,350px);margin:6px auto 0}
+ .hero-services{max-width:none}
+ .stage .hero-services a{min-height:48px}
+ .posts{row-gap:32px}
+ .solutionband .line h2{font-size:clamp(21px,5.6vw,28px)}
+ .solutionband .switch{gap:5px}
+ .sectors img{height:auto;aspect-ratio:16/9}
+ .sectors .swiper-slide>div{padding:20px}
+}
+@media(max-width:370px){
+ .bar.wrap{width:94%}
+ .bar #menu{margin-left:6px;font-size:13px}
+ .solutionband .line h2{font-size:20px}
+ .intro .notice{font-size:11px}
+}
+
+.contact-card .office-location .wrap{width:100%;display:block;padding:22px 0 0}
+.contact-card .office-location svg{width:28px;height:28px;margin-bottom:6px}
+.contact-card .office-location h2{font-size:20px;gap:6px 12px}
+.contact-card .office-location address{font-size:15px}
+.contact-card .office-location .action{display:inline-flex;color:white;padding:10px 16px;margin:16px 0 0;min-height:44px}
+
+aside.contact-card{max-height:none;position:static}
+.contact-card .office-map{display:block;border:0;border-radius:12px;width:100%;height:clamp(310px,31vw,390px);margin-top:18px}
+.contact-card .map-expand{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--blue);font-weight:700;border:0;padding-bottom:0}
+@media(max-width:480px){aside.contact-card{padding:16px}}

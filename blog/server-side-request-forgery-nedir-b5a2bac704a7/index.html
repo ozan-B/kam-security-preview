@@ -1,0 +1,127 @@
+
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Server Side Request Forgery nedir ? | KamCyber</title>
+<meta name="description" content="SSRF (Server-Side Request Forgery), sunucu tarafında gerçekleşen bir saldırı türüdür. Bu saldırı türünde, saldırgan, sunucunun dış dünyaya…">
+<link rel="stylesheet" href="/kam-security-preview/static/swiper.css">
+<link rel="stylesheet" href="/kam-security-preview/static/corporate.css?v=17">
+
+<script defer src="/kam-security-preview/static/site.js?v=11"></script>
+<link rel="stylesheet" href="/kam-security-preview/static/medium.css?v=2"><script defer src="/kam-security-preview/static/medium.js"></script>
+<link rel="stylesheet" href="/kam-security-preview/static/responsive.css?v=3">
+<meta name="robots" content="noindex,nofollow"></head><body>
+
+<header><div class="wrap bar">
+<a href="/kam-security-preview/"><img src="/kam-security-preview/static/kam-header.svg" width="116" height="46" alt="KAM Security ana sayfa"></a>
+<button id="menu" aria-controls="nav" aria-expanded="false">Menü ☰</button>
+<nav id="nav" aria-label="Ana menü">
+
+<details><summary >Hizmetler</summary>
+<div class="mega"><div class="wrap"><div class="megagrid">
+<div><strong>Güvenlik testleri ve adli bilişim</strong><a href="/kam-security-preview/hizmetler/sizma-testi/">Sızma Testi</a><a href="/kam-security-preview/hizmetler/red-team/">Red Team</a><a href="/kam-security-preview/hizmetler/zafiyet-yonetimi/">Zafiyet Yönetimi</a><a href="/kam-security-preview/hizmetler/guvenli-yazilim/">Güvenli Yazılım</a><a href="/kam-security-preview/hizmetler/adli-bilisim/">Adli Bilişim</a>
+</div><div><strong>Güvenlik operasyonları</strong><a href="/kam-security-preview/hizmetler/guvenlik-izleme/">Güvenlik İzleme ve Log Analizi</a><a href="/kam-security-preview/hizmetler/olay-mudahalesi/">Olay Müdahalesi</a><a href="/kam-security-preview/hizmetler/uc-nokta-guvenligi/">Uç Nokta Güvenliği</a><a href="/kam-security-preview/hizmetler/tehdit-istihbarati/">Tehdit İstihbaratı</a>
+</div><div><strong>Altyapı ve danışmanlık</strong><a href="/kam-security-preview/hizmetler/kimlik-ve-erisim/">Kimlik ve Erişim Yönetimi</a><a href="/kam-security-preview/hizmetler/altyapi-guvenligi/">Sunucu ve Ağ Güvenliği</a><a href="/kam-security-preview/hizmetler/iso-27001-danismanligi/">ISO 27001 Danışmanlığı</a><a href="/kam-security-preview/hizmetler/kvkk-ve-uyum/">KVKK ve Uyum</a><a href="/kam-security-preview/hizmetler/farkindalik-egitimleri/">Siber Güvenlik ve BT Eğitimleri</a>
+</div>
+<div class="discover"><a href="/kam-security-preview/hizmetler/">Hizmetler <span>→</span></a>
+Güvenlik testlerini, izleme ve danışmanlık hizmetlerini inceleyin.</div>
+</div></div></div></details>
+
+<details><summary >Çözümler</summary>
+<div class="mega"><div class="wrap"><div class="megagrid">
+<div><strong>Teknolojiler</strong><a href="/kam-security-preview/cozumler/siem/">SIEM</a><a href="/kam-security-preview/cozumler/opencti/">Tehdit İstihbaratı (CTI)</a><a href="/kam-security-preview/cozumler/gravityzone/">Antivirüs Çözümleri</a>
+</div><div><strong>Altyapı</strong><a href="/kam-security-preview/cozumler/sophos/">Firewall Kurulum, Yönetim ve Danışmanlığı</a><a href="/kam-security-preview/cozumler/active-directory/">Active Directory</a>
+</div><div><strong>Sektörler</strong><a href="/kam-security-preview/cozumler/belediyeler/">Belediyeler ve yerel yönetimler</a><a href="/kam-security-preview/cozumler/kamu/">Kamu kurumları</a><a href="/kam-security-preview/cozumler/ozel-sektor/">Özel sektör</a><a href="/kam-security-preview/cozumler/kobi/">KOBİ’ler</a><a href="/kam-security-preview/cozumler/uretim-tesisleri/">Üretim Tesisleri ve Fabrikalar</a>
+</div>
+<div class="discover"><a href="/kam-security-preview/cozumler/">Çözümler <span>→</span></a>
+Kurumunuza uygun teknolojileri ve kullanım alanlarını keşfedin.</div>
+</div></div></div></details>
+
+<details><summary >Kaynaklar</summary>
+<div class="mega"><div class="wrap"><div class="megagrid">
+<div><strong>Rehberler</strong><a href="/kam-security-preview/bilgi-merkezi/proje-hazirligi/">Sızma testi teklifi için hangi bilgiler gerekir?</a><a href="/kam-security-preview/bilgi-merkezi/inceleme-talebi/">Dijital inceleme ve veri kurtarma talebi</a><a href="/kam-security-preview/bilgi-merkezi/sik-sorulan-sorular/">Sık sorulan sorular</a>
+</div>
+<div class="discover"><a href="/kam-security-preview/bilgi-merkezi/">Kaynaklar <span>→</span></a>
+Proje hazırlığından sonuçların takibine kadar rehberlerimizi okuyun.</div>
+</div></div></div></details>
+
+<details><summary >Kurumsal</summary>
+<div class="mega"><div class="wrap"><div class="megagrid">
+<div><strong>KamCyber</strong><a href="/kam-security-preview/kurumsal/hakkimizda/">Hakkımızda</a><a href="/kam-security-preview/kurumsal/calisma-yontemimiz/">Çalışma yöntemimiz</a><a href="/kam-security-preview/kurumsal/sertifikalarimiz/">Sertifikalarımız</a><a href="/kam-security-preview/kurumsal/aydinlatma-metni/">Aydınlatma Metni</a>
+</div>
+<div class="discover"><a href="/kam-security-preview/kurumsal/">Kurumsal <span>→</span></a>
+Ekibimizi ve çalışma yöntemimizi tanıyın.</div>
+</div></div></div></details>
+
+<a href="/kam-security-preview/hizmetler/farkindalik-egitimleri/">Eğitimler</a>
+<a href="/kam-security-preview/blog/">Blog</a><a href="/kam-security-preview/iletisim/">İletişim</a></nav>
+
+<a class="action" href="/kam-security-preview/iletisim/?konu=Teklif%20talebi">Teklif Al <span>↗</span></a>
+
+</div></header>
+
+
+
+<main>
+
+<section class="hero inner"><div class="wrap"><div class="crumb"><a href="/kam-security-preview/">Ana Sayfa</a> / <a href="/kam-security-preview/blog/">Blog</a> / Server Side Request Forgery nedir ?</div>
+<h1>Server Side Request Forgery nedir ?</h1><p>SSRF (Server-Side Request Forgery), sunucu tarafında gerçekleşen bir saldırı türüdür. Bu saldırı türünde, saldırgan, sunucunun dış dünyaya…</p></div></section>
+<div class="wrap block">
+
+
+<div class="columns"><article class="story">
+<p class="byline">Yazar: <strong>Ozan Bozkurt</strong></p>
+
+<img class="cover"  alt="" src="/kam-security-preview/media/blog/kam-covers/kam-24.jpg">
+
+<div class="medium-body">
+<hr><figure><a href="https://cdn-images-1.medium.com/max/800/1*P4IqPYI205TJTzFI-c7tIg.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*P4IqPYI205TJTzFI-c7tIg.png" width="633" height="370" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><p>SSRF (Server-Side Request Forgery), sunucu tarafında gerçekleşen bir saldırı türüdür. Bu saldırı türünde, saldırgan, sunucunun dış dünyaya HTTP veya diğer ağ protokolleri üzerinden istekler yapmasını sağlamak için sunucuda bulunan güvensiz bir kod parçasını sömürür.</p><p>SSRF saldırılarında saldırgan, sunucuda çalışan bir uygulamanın dış kaynaklara (örneğin, diğer sunuculara veya web hizmetlerine) erişmesini sağlayacak şekilde manipüle edilmiş bir istek gönderir. Saldırgan genellikle bu saldırı türünü kullanarak sunucunun iç ağına veya yerel servislere erişmeye çalışır.</p><h4>SSRF saldırılarının zararları şunlar olabilir:</h4><ol><li><strong>Gizli verilere erişim: </strong>Saldırgan, sunucunun iç ağına veya yerel servislere erişerek gizli verilere erişebilir.</li><li><strong>Sistem bozulması: </strong>Saldırgan, sunucunun iç ağına veya yerel servislere zararlı istekler göndererek sistemde bozulmaya veya hizmet kesintisine neden olabilir.</li><li><strong>Yatırım amaçlı kullanım: </strong>Saldırgan, hedefteki sunucuyu istismar ederek başka hedeflere saldırmak için sunucunun ağ erişimini kullanabilir.</li></ol><ul><li><strong>Sunucudaki dosyaları okuma</strong></li><li><strong>Normal olarak erişilemeyen iç ağdaki tarama ve saldırı sistemleri</strong></li><li><strong>Bu ana makinelerde çalışan hizmetleri numaralandırmak ve saldırmak</strong></li><li><strong>Host-Based tabanlı kimlik doğrulama hizmetlerinden faydalanarak authentication bypass</strong></li></ul><blockquote>SSRF saldırıları genellikle sunucunun girişlerini (URL, dosya yolu vb.) doğru şekilde doğrulamayan veya filtrelemeyen web uygulamaları aracılığıyla gerçekleştirilir. Bu nedenle, web uygulamalarını geliştirirken, kullanıcı girişlerini dikkatlice doğrulamak ve filtrelemek önemlidir. Ayrıca, sunucuda bulunan hizmetlerin dış dünyaya erişimini sıkı bir şekilde kontrol etmek ve kısıtlamak da önemlidir.</blockquote><hr><h4>SSRF Saldırısını Doğrulama Yöntemleri ve Blind SSRF :</h4><ul><li>SSRF saldırısını doğrulamak için kullanılabilecek yöntemlerden biri, içerik tabanlı SSRF’dir. Bu yöntemde, saldırgan, SSRF hedefi olan sunucudan alınan yanıtın içeriğini inceleyerek istenen URL’ye erişilip erişilmediğini doğrulayabilir.</li><li>İkinci bir yöntem ise, boolean tabanlı SSRF’dir. Bu yöntemde, saldırgan, SSRF hedefine gönderilen isteğin sonucunu değil, sadece HTTP yanıt kodunu (örneğin, 404 veya 500 gibi) inceleyerek istenen URL’ye erişilip erişilmediğini doğrulayabilir.</li></ul><p>Bu yöntemler, saldırganların SSRF saldırısının başarılı olup olmadığını doğrulamak için kullandığı yaygın tekniklerdir. Ancak, ana bilgisayarın çalışır durumda olup olmadığını belirlemek için her zaman yanıt kodları veya içerik kullanılamayabilir.</p><p>-Bu tür senaryolar için Kör SSRF adı verilen dolaylı bir SSRF türü kullanılır. Ana bilgisayarın çalışır durumda olup olmadığını belirlemek için olası durumlar arasındaki zaman farkını kullanırız. Sunucunun yanıt vermesi çok uzun sürerse, ana bilgisayarın çalışmadığı sonucuna varabiliriz. Bunun nedeni, bu durumda sunucunun ana bilgisayara ulaşmak için birden fazla girişimde bulunması ve dolayısıyla zamanın gecikmesidir.</p><p>Kör SSRF, yükün başarıyla gönderilip gönderilmediğini kontrol edecek bir yanıt olmadığından, yararlanılması nispeten daha zordur. Ancak, bu yöntemle de ana bilgisayarın durumu hakkında önemli bilgiler elde edilebilir.</p><hr><h3>Web Uygulamalarında SSRF Zafiyetlerini Tespit Etmek</h3><p>SSRF (Server-Side Request Forgery) zafiyetlerini tespit etmek için otomatik veya yarı otomatik araçlar kullanmak önemlidir, ancak her iki yaklaşımın da avantajları ve dezavantajları vardır.</p><p>SSRF zafiyetini daha iyi anlamak için bWAPP ‘te bir örnek çözelim .</p><figure><a href="https://cdn-images-1.medium.com/max/800/1*6nqy4Khc5dnKLvu6wHoLnw.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*6nqy4Khc5dnKLvu6wHoLnw.png" width="899" height="563" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><ul><li>Sayfa, SSRF’den yararlanmanın üç yolunu belirtir.</li><li>1. seçenek RFI kullanarak dahili iç ağda port taraması yapabilceğimizi söylüyor . Bu nedenle portaldan “Remote &amp; Local File Inclusion (RFI/LFI)” sayfasına göz atacağız</li></ul><figure><a href="https://cdn-images-1.medium.com/max/800/1*-0FJ71WcMKAct8eT-US5cA.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*-0FJ71WcMKAct8eT-US5cA.png" width="913" height="522" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><ul><li>Açılır listeden bir dil seçildikten sonra URL’de bir <strong>language</strong> parametresi görünür. Bu, URL’yi değiştirmek için iyi bir kullanıcı girişi gibi görünüyor.</li></ul><figure><a href="https://cdn-images-1.medium.com/max/1200/1*Fdz_H4LL4Ff9_ui78pTgkQ.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/1200/1*Fdz_H4LL4Ff9_ui78pTgkQ.png" width="1964" height="653" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><ul><li>Dil parametresinin SSRF istismarı gerçekleştirmemize izin verip vermediğini test edelim</li><li>language parametresine şu değeri girelim: “http://www.google.com”</li></ul><figure><a href="https://cdn-images-1.medium.com/max/800/1*y9UsaRpMS6cnAzuV86PT6g.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*y9UsaRpMS6cnAzuV86PT6g.png" width="950" height="844" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><ul><li><strong>İşe yaradı! Savunmasız bWAPP sunucusunun istenen web sayfasını getirmesini sağlamayı başardık. Dolayısıyla uygulamanın SSRF saldırısına karşı savunmasız olduğu sonucuna varabiliriz.</strong></li><li>Şimdi web uygulamasını barındıran iç ağda port taraması yapmaya çalışacağız.</li><li>SSRF örneğindeki ilk seçenekteki olan <strong>Port scan</strong> sözcüğünün üzerine tıkladığınızda açılan sayfa aşağıdaki resimdedir.Bu dosya port taraması yapacak kodu içeriyor .</li></ul><figure><a href="https://cdn-images-1.medium.com/max/800/1*V_CpzQtHon04S24WVNutPA.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*V_CpzQtHon04S24WVNutPA.png" width="866" height="1201" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><ul><li>Şimdi bu kodu curl komutunu kullanarak bulunduğumuz dizine txt dosyası olarak kaydedelim.</li></ul><figure><a href="https://cdn-images-1.medium.com/max/800/1*HtiSK59X9Thmei4iZUNLCA.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*HtiSK59X9Thmei4iZUNLCA.png" width="1288" height="168" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><ul><li>bulunduğumuz dizini kendi ip adresim üzerinden 8000 portu ile dışarıya açalım .</li></ul><figure><a href="https://cdn-images-1.medium.com/max/800/1*ZRlI7qGbWoPzS5javfJ1Aw.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*ZRlI7qGbWoPzS5javfJ1Aw.png" width="1002" height="128" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><ul><li>Artık gelelim SSRF açığını kullanarak port tarama saldırımıza:</li><li>Url’e kendi ip’mizi ve :8000 yazdığımıza bulunduğumuz dizini görücez burada kaydettiğimiz txt dosyasına tıklayarak yukarıda çıkan url adresini kopyalıyoruz. Ve daha sonra kopyaladığımız bu url’yi RFI örneğidneki language parametresine veriyoruz .Aşağıdaki iki ekran görüntüsünde bu işlemi yapıcam .</li></ul><figure><a href="https://cdn-images-1.medium.com/max/800/1*mmOdKZJRtgIPVO4X52nEIw.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*mmOdKZJRtgIPVO4X52nEIw.png" width="711" height="796" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><figure><a href="https://cdn-images-1.medium.com/max/1200/1*X5ouwms44i8z4FLE_AoM5Q.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/1200/1*X5ouwms44i8z4FLE_AoM5Q.png" width="1628" height="669" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><ul><li>Koddaki alerti çalıştırıyor bunu gördük .</li><li>Biraz bekleyince de port taramasının sonuçlarını görüyoruz .</li></ul><figure><a href="https://cdn-images-1.medium.com/max/800/1*M6QBgX-XG_g4bnB25_mgKg.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*M6QBgX-XG_g4bnB25_mgKg.png" width="570" height="326" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><hr><p>Şimdi 2.seçenek olan “Access resources on the internal network using XXE.” örneğine bakalım . Access kelimesine tıkladığımızda bizi bir xml kodu karşılıyor .</p><figure><a href="https://cdn-images-1.medium.com/max/1200/1*0pTR8lPvCNZFiEJebCabAA.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/1200/1*0pTR8lPvCNZFiEJebCabAA.png" width="1257" height="311" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><ul><li>Genel olarak, bu format, bir XML belgesinin içeriğini almak için kullanılırken, belirli bir XML dosyasına erişim sağlamak için hedeflenmiş bir saldırıya benziyor.</li><li>İlk kod, <code>bWAPP</code> varlığı, <code>http://localhost/bWAPP/robots.txt</code> adlı bir dosyayı çağırır. Bu, <code>robots.txt</code> dosyasını okumak için kullanılan bir URI olduğunu düşündürmektedir.</li><li>ikinci sonra, <code>http://localhost/bWAPP/passwords/heroes.xml</code> adresine bir istek yapar ve bu XML belgesinin içeriğini Base64 olarak kodlamaya çalışır.</li></ul><p>Şimdi xmlodasına gidip saldırıyı yapalım .</p><ul><li>Bu sefe burp suite kullanarak deneyelim . Ben burp suite’in kendi browserını kullanıcam .Aşağıdaki örneği browserdan açalım .</li></ul><figure><a href="https://cdn-images-1.medium.com/max/800/1*gXAymKJvuZxA2dJbiqqTCg.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*gXAymKJvuZxA2dJbiqqTCg.png" width="915" height="734" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><ul><li>Burp suite de Intercept on seçeneğine tıklayın ve daha sonra xxe örneğindeki Any bugs? butonuna tıklayın , Post isteğini yakalamış olacaksınız . Aynı aşağıdaki resimdeki gibi .</li><li>İşlemleri daha kolaylaştırmak ve efektif hale getirmek için yukarıdaki resimde sağ tık + send to repeater seçeneğine tıklayın . Daha sonra üsttteki bardan Repeater başlığına tıklayın karşınızda aşağıdaki fotğraf çıkmalı .</li></ul><figure><a href="https://cdn-images-1.medium.com/max/800/1*9GXytiYyGj8CxhHyEfEkTw.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/800/1*9GXytiYyGj8CxhHyEfEkTw.png" width="1279" height="577" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><ul><li>En alttaki &lt;reset&gt; tagı ile başlayan xml formatını silip 1. xml verimiz ile değiştireceğiz <strong>(root.txt dosyasının içindekileri görmeyi hedefliyoruz şuan) </strong>. Daha sonra Send butonuna tıklayarak . İsteği göndereceğiz .Aşağıdaki 2 fotoğrafta bunu gösteriyor olacağım .</li></ul><figure><a href="https://cdn-images-1.medium.com/max/1200/1*XwgeBdusk1NYA3W8LRfF5A.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/1200/1*XwgeBdusk1NYA3W8LRfF5A.png" width="1851" height="545" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><ul><li>1. işlem başarılı gerçekleşti root.txt dosyasının içindeki veriyi görebiliyoruz .</li><li>şimdi sıra 2. kodu enjekte etmekte . Bununla da /localhost/bWAPP/passwords/heroes.xml yolundaki verilere ulaşmayı hedefliyoruz . Aşağıda sonucu görelim .</li></ul><figure><a href="https://cdn-images-1.medium.com/max/1200/1*jYaE7d32BihpGsJ8hOAPmA.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/1200/1*jYaE7d32BihpGsJ8hOAPmA.png" width="1853" height="703" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><ul><li>Base 64 formatında verimize ulaştık şimdi bu veriyi decode edip işlemimize son verelim .</li></ul><figure><a href="https://cdn-images-1.medium.com/max/1200/1*guQcPKDZ8qAQg2vMvHxxLA.png" class="medium-picture" rel="noreferrer"><img src="https://cdn-images-1.medium.com/max/1200/1*guQcPKDZ8qAQg2vMvHxxLA.png" width="2160" height="1234" alt="Yazı görseli" loading="lazy" referrerpolicy="no-referrer"><span hidden>Görseli Medium’da aç ↗</span></a></figure><ul><li>Kullanıcı adı ve şifre bilgilerine ulaştık .</li></ul><p>Bu atakta bu kadar dı. İyi günler .</p>
+</div>
+
+<a class="privacy" href="/kam-security-preview/blog/">← Tüm yazılar</a></article>
+<aside><h3>Ssrf</h3><a href="/kam-security-preview/blog/?category=Ssrf">Bu kategorideki yazılar →</a>
+<h3>Diğer yazılar</h3><a href="/kam-security-preview/blog/mimikatz-ile-dcsync-attack-ve-splunk-ile-detection-d7a9169ec917/">Mimikatz ile DCSync Attack ve Splunk ile Detection</a><a href="/kam-security-preview/blog/sharphound-kullanilarak-active-directory-kesif-faaliyetlerinin-splunk-ile-tespit-edilmesi-b073a383b077/">SharpHound Kullanılarak Active Directory Keşif Faaliyetlerinin Splunk ile Tespit Edilmesi</a><a href="/kam-security-preview/blog/password-spraying-attack-ve-splunk-ile-detection-8a00c209562f/">Password Spraying Attack ve Splunk ile Detection</a><a href="/kam-security-preview/blog/mythic-c2-server-ile-as-rep-roasting-attack-ve-splunk-ile-detection-5c46bccf3e3f/">Mythic C2 Server ile AS-REP Roasting Attack ve Splunk ile Detection</a>
+</aside></div>
+
+
+
+</div>
+</main>
+<footer id="alt-menu">
+<div class="wrap">
+<div class="foot-grid">
+<div class="foot-brand"><a href="/kam-security-preview/"><img src="/kam-security-preview/static/kam.svg" alt="KAM Security" width="126" height="50"></a>
+<p>Kamu kurumları ve özel sektör için sızma testi, güvenlik izleme ve adli bilişim hizmetleri sunuyoruz.</p></div>
+<div><h3><a href="/kam-security-preview/hizmetler/">Hizmetler</a></h3>
+<a href="/kam-security-preview/hizmetler/sizma-testi/">Sızma Testi</a>
+<a href="/kam-security-preview/hizmetler/red-team/">Red Team</a>
+<a href="/kam-security-preview/hizmetler/guvenlik-izleme/">SOC Hizmeti</a>
+<a href="/kam-security-preview/hizmetler/adli-bilisim/">Adli Bilişim</a>
+<a href="/kam-security-preview/hizmetler/olay-mudahalesi/">Olay Müdahalesi</a></div>
+<div><h3><a href="/kam-security-preview/cozumler/">Çözümler</a></h3>
+<a href="/kam-security-preview/cozumler/siem/">SIEM</a>
+<a href="/kam-security-preview/cozumler/uretim-tesisleri/">Üretim ve Fabrikalar</a><a href="/kam-security-preview/cozumler/opencti/">Tehdit İstihbaratı (CTI)</a>
+<a href="/kam-security-preview/cozumler/sophos/">Firewall Kurulum, Yönetim ve Danışmanlığı</a>
+<a href="/kam-security-preview/cozumler/active-directory/">Active Directory</a></div>
+<div><h3>Eğitim ve Danışmanlık</h3>
+<a href="/kam-security-preview/hizmetler/farkindalik-egitimleri/">Farkındalık Eğitimleri</a>
+<a href="/kam-security-preview/hizmetler/iso-27001-danismanligi/">ISO 27001 Danışmanlığı</a>
+<a href="/kam-security-preview/hizmetler/kvkk-ve-uyum/">KVKK ve Uyum</a></div>
+<div><h3><a href="/kam-security-preview/bilgi-merkezi/">Kaynaklar</a></h3>
+<a href="/kam-security-preview/blog/">Blog</a><a href="/kam-security-preview/bilgi-merkezi/proje-hazirligi/">Sızma Testi Teklifi</a>
+<a href="/kam-security-preview/bilgi-merkezi/sik-sorulan-sorular/">Sık Sorulan Sorular</a></div>
+<div><h3><a href="/kam-security-preview/kurumsal/">Kurumsal</a></h3>
+<a href="/kam-security-preview/kurumsal/hakkimizda/">Hakkımızda</a>
+<a href="/kam-security-preview/kurumsal/calisma-yontemimiz/">Nasıl Çalışıyoruz?</a>
+<a href="/kam-security-preview/kurumsal/sertifikalarimiz/">Sertifikalarımız</a>
+<a href="/kam-security-preview/iletisim/">İletişim</a></div>
+</div>
+<div class="foot-base"><span>© 2026 KamCyber</span><a href="/kam-security-preview/kurumsal/aydinlatma-metni/">Aydınlatma Metni</a><span>Gaziantep, Türkiye</span><a href="mailto:info@kamcyber.com">info@kamcyber.com</a></div>
+</div>
+</footer>
+</body></html>
+
+
+
+
